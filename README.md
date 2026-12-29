@@ -7,7 +7,7 @@ The FMOD API is already installed in the repository in case if you were wonderin
 
 I started making this engine for practice but i decided to complete it to help other people's fangames, also because i wanted it to have clean code.
 
-****Any issues, bugs or crashes let me know 'Ameliakuromi' on discord, theres no server for this engine, yet?****
+****Any issues, bugs or crashes let me know ('Ameliakuromi' on discord), theres no server for this engine, yet?****
 
 Whats different than the base game:
 * **Start** and **End** events for states (Example can be found in **playerTemplate**)
