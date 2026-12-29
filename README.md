@@ -15,7 +15,7 @@ Whats different than the base game:
 * **Start** and **End** events for states (Example can be found in **playerTemplate**)
 * Easier setup for levels, music and achievements (Can be found in **__game_setup**)
 * Boss system (hopefully with the same behavior as base PT) that can be easily modified (Example at **par_testboss** and **bossInit** inside **bossUtil**)
-* Language system functional by **csv** files (Reminds you of something?), No language menu yet.
+* Language system functional by using **csv** files (Reminds you of something?), No language menu yet.
 
 # FMOD SETUP
 The project wont let you compile withour Go to the fmod extension, and set "Windows SDK" to the "FMOD Studio API Windows" Folder located instide the repo
