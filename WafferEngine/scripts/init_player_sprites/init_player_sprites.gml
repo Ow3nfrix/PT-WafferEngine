@@ -82,6 +82,7 @@ function init_player_sprites(_prefix) constructor {
 		"timesup",
 		"entergate",
 		"superspring",
+		"winding",
 		
 		"rankD", "rankC", "rankB", "rankA", "rankS", "rankP",
 		

@@ -1,0 +1,1 @@
+windingAnim = 0

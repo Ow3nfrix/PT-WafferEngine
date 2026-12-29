@@ -42,5 +42,5 @@ if place_meeting(x, y, obj_uparrowhitbox) && states.state == normalState
 
 draw_reset_props()
 //draw_text(x, y - 60, string(vsp))
-//draw_text(x, y - 71, string(hsp))
+draw_text(x, y - 71, string(windingAnim))
 //draw_sprite(mask_index, 0, x, y)

@@ -30,8 +30,7 @@ if superchargecount > 9 {
 		supercharged = true
 	}
 }
-if supercharged && states.state != actorState
-{
+if supercharged && states.state != actorState {
     if superchargeeffect > 0
         superchargeeffect--;
     else if states.check(normalState, machState, mach3State) {
@@ -45,6 +44,13 @@ carry_x += walloffset
 pushHsp = approach(pushHsp, 0, 0.5)
 walloffset = approach(walloffset, 0, 0.5)
 eventFrames.update()
+
+if sprite_index == spr.winding && states.state != normalState
+	windingAnim = 0;
+if states.check(mach3State, machState, climbwallState) {
+	if windingAnim < 2000
+		windingAnim = min(windingAnim + 1, 2000)
+}
 
 if movespeed > 12 && abs(hsp) > 12 && states.state == mach3State {
 	speedlines = true

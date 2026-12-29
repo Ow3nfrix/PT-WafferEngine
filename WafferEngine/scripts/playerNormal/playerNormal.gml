@@ -64,12 +64,16 @@ function playerNormal() {
 		var _move_spr = spr.move
 		var _jump_spr = spr.jump
 		var _fall_spr = spr.fall
+		if windingAnim >= 1800
+			_idle_spr = spr.winding
 		
-		if anim_is(spr.facehurtup)
-			_idle_spr = spr.facehurtup	
+		if anim_is(spr.facehurtup) {
+			windingAnim = 0
+			_idle_spr = spr.facehurtup
+		}
 		if anim_ended(spr.facehurtup) || anim_is(spr.facehurt)
 			_idle_spr = spr.facehurt
-
+		
 		if anim_is(spr.stompprep, spr.stomp) {
 			_fall_spr = spr.stomp
 			_jump_spr = spr.stompprep
@@ -108,6 +112,7 @@ function playerNormal() {
 			if (movespeed > maxmovespeed)
 				movespeed -= deccel;		
 		} else {
+			windingAnim = max(windingAnim - 1, 0)
 			movespeed = 0	
 			dir = 0
 		}

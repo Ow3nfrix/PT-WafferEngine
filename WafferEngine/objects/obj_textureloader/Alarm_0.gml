@@ -8,6 +8,5 @@ if len > 0 {
 }
 with obj_save
 	options.ensureLoad()
-room_goto(rm_initobjects);
 screen_apply_vsync();
 

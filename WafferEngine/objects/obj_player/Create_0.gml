@@ -9,6 +9,7 @@ speedlines_img = 0
 paletteselect = 1
 pattern = noone
 pattern_ix = 0
+windingAnim = 0
 eventFrames = new scr_frameEvent()
 collision_init()
 initPlayerSprites()

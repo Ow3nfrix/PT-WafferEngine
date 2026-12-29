@@ -79,6 +79,7 @@ function resetGameplayVariables() { // actually an init function but also used f
 			expressionTime = 0
 		}
 		with obj_player {
+			windingAnim = 0
 			states.set(templateState)
 			hurted = false
 			supercharged = 0
