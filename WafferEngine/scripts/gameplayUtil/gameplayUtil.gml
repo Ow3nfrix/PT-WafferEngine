@@ -71,6 +71,8 @@ function resetGameplayVariables() { // actually an init function but also used f
 		}
 		obj_hud.hud_posY = 0
 		obj_hud.tv_posY = 0
+		obj_hud.timer.showtime = 100
+		obj_hud.timer.pizzaface_sprite = spr_timer_pizzaface1
 		with obj_hud.tv {
 			state = 0
 			sprite_index = spr_player_tv_off
