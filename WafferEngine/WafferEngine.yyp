@@ -154,6 +154,7 @@
     {"id":{"name":"obj_cutscene","path":"objects/obj_cutscene/obj_cutscene.yy",},},
     {"id":{"name":"obj_dashpad","path":"objects/obj_dashpad/obj_dashpad.yy",},},
     {"id":{"name":"obj_debrisController","path":"objects/obj_debrisController/obj_debrisController.yy",},},
+    {"id":{"name":"obj_debugtext","path":"objects/obj_debugtext/obj_debugtext.yy",},},
     {"id":{"name":"obj_destroyable","path":"objects/obj_destroyable/obj_destroyable.yy",},},
     {"id":{"name":"obj_door","path":"objects/obj_door/obj_door.yy",},},
     {"id":{"name":"obj_doorA","path":"objects/obj_doorA/obj_doorA.yy",},},

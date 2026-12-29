@@ -191,8 +191,8 @@
   "maintainGms1Font":false,
   "name":"Font1",
   "parent":{
-    "name":"LT_GSM2",
-    "path":"LT_GSM2.yyp",
+    "name":"WafferEngine",
+    "path":"WafferEngine.yyp",
   },
   "pointRounding":0,
   "ranges":[

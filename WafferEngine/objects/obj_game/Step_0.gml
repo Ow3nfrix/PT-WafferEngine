@@ -104,10 +104,10 @@ array_foreach(global.achievementConstants, function(_val, _in) {
 })
 global.combotimepause = max(global.combotimepause - 1, 0)
 with global.combo {
-	if time > 0 && !instance_exists(obj_cutscene) && !global.combotimepause {
-		time = max(time - 0.15, 0)
+	if time > 0
 		ended = false
-	}
+	if time > 0 && !instance_exists(obj_cutscene) && !global.combotimepause
+		time = max(time - 0.15, 0)
 	if time == 0 && count > 0 && !ended {
 	    if count >= 1
 	        fmod_play_quick("event:/SFX/ui/combokashing");

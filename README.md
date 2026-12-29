@@ -1,11 +1,13 @@
 # Pizza Tower - Waffer Engine
 Pizza Tower Engine (GMS2 2026) + FMOD Project
 
-Pizza Tower Engine that fixes most moveset bugs, adds visual tweaks, adds easier setup and more
+Pizza Tower Engine that fixes most moveset bugs, adds visual tweaks, adds easier setup and more.
 
 The FMOD API is already installed in the repository in case if you were wondering what fmod version does use this.
 
 I started making this engine for practice but i decided to complete it to help other people's fangames, also because i wanted it to have clean code.
+
+This engine is for slightly advanced Gamemaker users in terms of coding stuff, the setups are for average users.
 
 ****Any issues, bugs or crashes let me know ('Ameliakuromi' on discord), theres no server for this engine, yet?****
 
@@ -16,7 +18,7 @@ Whats different than the base game:
 
 
 # FMOD SETUP
-Go to the fmod extension, and set "Windows SDK" to the "FMOD Studio API Windows" Folder located instide the repo
+The project wont let you compile withour Go to the fmod extension, and set "Windows SDK" to the "FMOD Studio API Windows" Folder located instide the repo
 ![](/fmodguide1.png)
 ![](/fmodguide2.png)
 

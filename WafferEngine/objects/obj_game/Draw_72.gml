@@ -14,7 +14,7 @@ var _still_parallax = function(_spr) {
 }
 cycle++ // use this for scrolling bgs, like this '(cycle * scrollingSpeed)
 // Presets
-if string_ends_with(room_get_name(room), "_secret") && global.currentLevel != "" {
+if isSecret() {
 	draw_parallax_scroll(bg_secret, 0, -0.5, -0.5)
 } else {
 	switch room {

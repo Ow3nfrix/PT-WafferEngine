@@ -96,6 +96,7 @@
     {"name":"obj_cutscene","order":1,"path":"objects/obj_cutscene/obj_cutscene.yy",},
     {"name":"obj_dashpad","order":15,"path":"objects/obj_dashpad/obj_dashpad.yy",},
     {"name":"obj_debrisController","order":3,"path":"objects/obj_debrisController/obj_debrisController.yy",},
+    {"name":"obj_debugtext","order":14,"path":"objects/obj_debugtext/obj_debugtext.yy",},
     {"name":"obj_destroyable","order":2,"path":"objects/obj_destroyable/obj_destroyable.yy",},
     {"name":"obj_doorA","order":1,"path":"objects/obj_doorA/obj_doorA.yy",},
     {"name":"obj_doorB","order":2,"path":"objects/obj_doorB/obj_doorB.yy",},

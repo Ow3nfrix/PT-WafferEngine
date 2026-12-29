@@ -18,6 +18,8 @@ if (global.escape.active && sprite_index != spr_pizzaportal_outline) {
 			}
 			
 			with playerid {
+				flash = false
+				flashTime = 0
 				states.set(actorState)
 				anim_set(spr.enterlapportal)
 				xscale = sign(other.image_xscale)
