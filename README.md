@@ -9,7 +9,7 @@ I started making this engine for practice but i decided to complete it to help o
 
 This engine is for slightly advanced Gamemaker users in terms of coding stuff, the setups are for average users.
 
-****Any issues, bugs or crashes let me know ('Ameliakuromi' on discord), theres no server for this engine, yet?****
+****Any issues, bugs, suggestions or crashes let me know ('Ameliakuromi' on discord) OR at the 'Issues' tab, theres no discord server for this engine, yet?****
 
 Whats different than the base game:
 * **Start** and **End** events for states (Example can be found in **playerTemplate**)
