@@ -45,6 +45,7 @@ global.currency_total_add = 0
 resetGameplayVariables()
 function resetGameplayVariables() { // actually an init function but also used for reset, so smart
 	if room != loadingroom {
+		fmod_instance_stop(global.snd_escaperumble)
 		instance_destroy(par_follower)	
 		instance_destroy(obj_pizzaface, false)
 		instance_destroy(obj_combotitle)
