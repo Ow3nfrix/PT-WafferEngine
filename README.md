@@ -32,4 +32,5 @@ Cherrylowlz - Playtesting and logo concept, shoutout to her.
 
 Ameliakuromi (Me) - Coding
 
-
+# License
+[MIT](https://choosealicense.com/licenses/mit/)
