@@ -1,7 +1,6 @@
 if (global.escape.active && sprite_index != spr_pizzaportal_outline) {
 	image_alpha = 1;
 	if visible {
-		
 		if other.playerid == noone && place_meeting(x, y, obj_player) {
 			fmod_play_quick("event:/SFX/secretportal/enter")
 			playerid = instance_place(x, y, obj_player)

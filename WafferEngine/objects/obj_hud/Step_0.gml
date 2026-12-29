@@ -40,10 +40,11 @@ with tv {
 			with obj_player {
 				if global.combo.time > 0 && global.combo.count > 0
 					_spr = spr.tv_exprcombo
+				if global.escape.active 
+					_spr = spr.tv_exprpanic
 				var _state = states.state
 				if _state == mach3State 
 					_spr = movespeed >= 16 ? spr.tv_exprmach4 : spr.tv_exprmach3
-					
 			}
 			if _spr != sprite_index {
 				whitenoise_img = 0

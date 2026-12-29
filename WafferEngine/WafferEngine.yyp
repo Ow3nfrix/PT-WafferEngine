@@ -907,6 +907,7 @@
     {"id":{"name":"spr_player_tv_exprhurt9","path":"sprites/spr_player_tv_exprhurt9/spr_player_tv_exprhurt9.yy",},},
     {"id":{"name":"spr_player_tv_exprmach3","path":"sprites/spr_player_tv_exprmach3/spr_player_tv_exprmach3.yy",},},
     {"id":{"name":"spr_player_tv_exprmach4","path":"sprites/spr_player_tv_exprmach4/spr_player_tv_exprmach4.yy",},},
+    {"id":{"name":"spr_player_tv_exprpanic","path":"sprites/spr_player_tv_exprpanic/spr_player_tv_exprpanic.yy",},},
     {"id":{"name":"spr_player_tv_idle","path":"sprites/spr_player_tv_idle/spr_player_tv_idle.yy",},},
     {"id":{"name":"spr_player_tv_idleanim1","path":"sprites/spr_player_tv_idleanim1/spr_player_tv_idleanim1.yy",},},
     {"id":{"name":"spr_player_tv_idleanim2","path":"sprites/spr_player_tv_idleanim2/spr_player_tv_idleanim2.yy",},},

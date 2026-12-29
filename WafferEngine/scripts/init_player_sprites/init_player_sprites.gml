@@ -113,6 +113,8 @@ function init_player_sprites(_prefix) constructor {
 		"tv_exprhurt8",
 		"tv_exprhurt9",
 		"tv_exprhurt10",
+		"tv_exprpanic",
+		
 		"trickjump",
 
 	]
