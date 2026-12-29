@@ -1,0 +1,1 @@
+enemyInit(spr_slimemove, spr_slimegrabbed, spr_slime_scared, spr_slimedead)

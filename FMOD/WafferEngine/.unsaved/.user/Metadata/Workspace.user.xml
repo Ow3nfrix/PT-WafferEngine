@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="Workspace" id="{edb4dacc-8005-4e02-8f05-7631bca061e8}">
+		<relationship name="projectSettings">
+			<destination>{ede2df2d-e0c4-442f-aa37-12fc8f4d7d62}</destination>
+		</relationship>
+		<relationship name="changelist">
+			<destination>{95e57fae-c5b6-4a49-9c28-e4db7a00dfcb}</destination>
+		</relationship>
+	</object>
+	<object class="ProjectSettings" id="{ede2df2d-e0c4-442f-aa37-12fc8f4d7d62}">
+		<property name="openWindows">
+			<value>Event Editor 1</value>
+		</property>
+		<property name="windowLayout">
+			<value>AAAABgAAAB4ARQB2AGUAbgB0ACAAQgByAG8AdwBzAGUAcgAgADEAAABCAdnQywADAAAAAAKAAAAAcgAABA8AAANgAAACgAAAAJEAAAQPAAADYAAAAAAAAAAABpAAAAKAAAAAkQAABA8AAANgAAAAHABFAHYAZQBuAHQAIABFAGQAaQB0AG8AcgAgADEAAABCAdnQywADAAAAAAAA////+AAABo8AAAPxAAACCAAAAQkAAAYnAAACrAAAAAACAAAABpAAAAAAAAAAFwAABo8AAAPxAAAAHABFAHYAZQBuAHQAIABFAGQAaQB0AG8AcgAgADIAAABCAdnQywADAAAAAAAA////+AAABo8AAAPxAAACCAAAAQkAAAYnAAACrAAAAAACAAAABpAAAAAAAAAAFwAABo8AAAPxAAAADgBNAGkAeABlAHIAIAAxAAAAQgHZ0MsAAwAAAAAAAP////gAAAaPAAAD8QAAAggAAAEJAAAGZwAAA8QAAAAAAgAAAAaQAAAAAAAAABcAAAaPAAAD8QAAACgAUABhAHIAYQBtAGUAdABlAHIAcwAgAEIAcgBvAHcAcwBlAHIAIAAxAAAAQgHZ0MsAAwAAAAABEwAAAFoAAAI9AAADCAAAARMAAAB5AAACPQAAAwgAAAAAAAAAAAaQAAABEwAAAHkAAAI9AAADCAAAADAAUwBoAGEAcgBlAGQAIABFAGYAZgBlAGMAdABzACAAQgByAG8AdwBzAGUAcgAgADEAAABCAdnQywADAAAAAAMIAAAAsgAABWUAAAOgAAADCAAAANEAAAVlAAADoAAAAAAAAAAABpAAAAMIAAAA0QAABWUAAAOg</value>
+		</property>
+		<relationship name="activePlatform">
+			<destination>{376c5aa5-04f7-4dfd-93e6-13b9eb62ed0a}</destination>
+		</relationship>
+	</object>
+	<object class="WorkspaceChangelist" id="{95e57fae-c5b6-4a49-9c28-e4db7a00dfcb}" />
+</objects>

@@ -1,0 +1,5 @@
+sprite_delete(screenshot)
+sprite_delete(gui)
+scr_toggle_gameplay_objects(true)
+if is_callable(afterLoad)
+	afterLoad()

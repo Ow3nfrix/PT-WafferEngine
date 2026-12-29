@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"cutsceneLib",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"cutsceneLib",
+  "parent":{
+    "name":"Cutscene",
+    "path":"folders/Scripts/Cutscene.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

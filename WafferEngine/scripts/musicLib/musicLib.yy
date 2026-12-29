@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"musicLib",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"musicLib",
+  "parent":{
+    "name":"Libraries",
+    "path":"folders/Scripts/Libraries.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

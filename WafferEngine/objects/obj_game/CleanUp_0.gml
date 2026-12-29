@@ -1,0 +1,1 @@
+fmod_instance_kill(escapetheme)

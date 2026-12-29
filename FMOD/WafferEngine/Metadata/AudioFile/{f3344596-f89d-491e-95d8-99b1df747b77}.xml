@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{f3344596-f89d-491e-95d8-99b1df747b77}">
+		<property name="assetPath">
+			<value>sfx_door.ogg</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>1.9373333333333334</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{d89c7251-8cf8-4da0-aa8e-11d3dd6708d9}</destination>
+		</relationship>
+	</object>
+</objects>

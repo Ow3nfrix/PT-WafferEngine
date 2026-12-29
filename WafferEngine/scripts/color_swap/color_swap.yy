@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"color_swap",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"color_swap",
+  "parent":{
+    "name":"Utils",
+    "path":"folders/Scripts/Utils.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

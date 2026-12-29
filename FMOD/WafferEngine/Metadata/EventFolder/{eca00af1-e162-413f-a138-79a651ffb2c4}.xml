@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="EventFolder" id="{eca00af1-e162-413f-a138-79a651ffb2c4}">
+		<property name="name">
+			<value>superjump</value>
+		</property>
+		<relationship name="folder">
+			<destination>{91956d84-7832-49ff-a557-19c3623a2c2e}</destination>
+		</relationship>
+	</object>
+</objects>

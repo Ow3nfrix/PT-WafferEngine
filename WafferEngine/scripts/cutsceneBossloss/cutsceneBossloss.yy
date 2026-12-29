@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"cutsceneBossloss",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"cutsceneBossloss",
+  "parent":{
+    "name":"Cutscene",
+    "path":"folders/Scripts/Cutscene.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

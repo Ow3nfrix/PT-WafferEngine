@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"cutsceneSecretportal",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"cutsceneSecretportal",
+  "parent":{
+    "name":"Cutscene",
+    "path":"folders/Scripts/Cutscene.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

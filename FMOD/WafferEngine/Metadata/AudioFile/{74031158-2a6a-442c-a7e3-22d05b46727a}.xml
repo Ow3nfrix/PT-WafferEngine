@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{74031158-2a6a-442c-a7e3-22d05b46727a}">
+		<property name="assetPath">
+			<value>meatophobia.mp3</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>13.139591836734693</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{d89c7251-8cf8-4da0-aa8e-11d3dd6708d9}</destination>
+		</relationship>
+	</object>
+</objects>

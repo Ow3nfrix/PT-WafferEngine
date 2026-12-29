@@ -1,1 +1,33 @@
-# PT-WafferEngine
+# Pizza Tower - Waffer Engine
+Pizza Tower Engine (GMS2 2026) + FMOD Project
+
+Pizza Tower Engine that fixes most moveset bugs, adds visual tweaks, adds easier setup and more
+
+The FMOD API is already installed in the repository in case if you were wondering what fmod version does use this.
+
+I started making this engine for practice but i decided to complete it to help other people's fangames, also because i wanted it to have clean code.
+
+****Any issues, bugs or crashes let me know 'Ameliakuromi' on discord, theres no server for this engine, yet?****
+
+Whats different than the base game:
+* **Start** and **End** events for states (Example can be found in **playerTemplate**)
+* Easier setup for levels, music and achievements (Can be found in **__game_setup**)
+* Boss system (hopefully with the same behavior as base PT) that can be easily modified (Example at **par_testboss** and **bossInit** inside **bossUtil**)
+
+
+# FMOD SETUP
+Go to the fmod extension, and set "Windows SDK" to the "FMOD Studio API Windows" Folder located instide the repo
+![](/fmodguide1.png)
+![](/fmodguide2.png)
+
+
+# CREDITS
+Sparklehorsenikki - Collision system
+
+[Lavbubl](https://github.com/lavbubl) - [Complete Cook](https://github.com/lavbubl/CompleteCook) utils (Brightener shader, and pattern mask shader)
+
+Cherrylowlz - Playtesting
+
+Ameliakuromi (Me) - Coding
+
+

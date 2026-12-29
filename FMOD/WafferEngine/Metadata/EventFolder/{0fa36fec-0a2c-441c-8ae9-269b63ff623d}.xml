@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="EventFolder" id="{0fa36fec-0a2c-441c-8ae9-269b63ff623d}">
+		<property name="name">
+			<value>secretportal</value>
+		</property>
+		<relationship name="folder">
+			<destination>{b07eeb8a-c336-40ec-8287-a30bc2929060}</destination>
+		</relationship>
+	</object>
+</objects>

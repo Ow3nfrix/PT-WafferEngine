@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="Workspace" id="{edb4dacc-8005-4e02-8f05-7631bca061e8}">
+		<property name="builtBanksOutputDirectory">
+			<value>../../datafiles/Audio</value>
+		</property>
+		<relationship name="masterEventFolder">
+			<destination>{161d9262-c09e-42f7-a11e-b103d9c2d019}</destination>
+		</relationship>
+		<relationship name="masterTagFolder">
+			<destination>{7cd00ba8-d11a-4cda-b1e5-33cdab68cae4}</destination>
+		</relationship>
+		<relationship name="masterEffectPresetFolder">
+			<destination>{86643cd0-2b53-4587-aeeb-a33d9f93cef1}</destination>
+		</relationship>
+		<relationship name="masterParameterPresetFolder">
+			<destination>{c1234031-61b5-4175-b665-51ddaa69365d}</destination>
+		</relationship>
+		<relationship name="masterBankFolder">
+			<destination>{e69eac78-b6de-4bcf-b364-a4b725be7f75}</destination>
+		</relationship>
+		<relationship name="masterSandboxFolder">
+			<destination>{5174d318-9584-48b9-b2f2-946519a1cd69}</destination>
+		</relationship>
+		<relationship name="masterAssetFolder">
+			<destination>{d89c7251-8cf8-4da0-aa8e-11d3dd6708d9}</destination>
+		</relationship>
+		<relationship name="mixer">
+			<destination>{46ec3b38-e4f8-4dc7-b479-1f105bd0e2c6}</destination>
+		</relationship>
+		<relationship name="profilerSessionFolder">
+			<destination>{e7c4f310-09bb-4bc4-99d9-994e142afa23}</destination>
+		</relationship>
+		<relationship name="platforms">
+			<destination>{376c5aa5-04f7-4dfd-93e6-13b9eb62ed0a}</destination>
+		</relationship>
+	</object>
+</objects>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="EffectPreset" id="{34f76e0c-5306-41d5-82e6-c1777d10397d}">
+		<property name="name">
+			<value>3D Object</value>
+		</property>
+		<relationship name="folder">
+			<destination>{86643cd0-2b53-4587-aeeb-a33d9f93cef1}</destination>
+		</relationship>
+		<relationship name="effect">
+			<destination>{1871be9e-efb4-428a-aa1e-169ec446916c}</destination>
+		</relationship>
+	</object>
+	<object class="SpatialiserEffect" id="{1871be9e-efb4-428a-aa1e-169ec446916c}">
+		<property name="minimumDistance">
+			<value>6.80000019</value>
+		</property>
+		<property name="maximumDistance">
+			<value>1600</value>
+		</property>
+		<property name="overrideRange">
+			<value>true</value>
+		</property>
+		<property name="extentMode">
+			<value>1</value>
+		</property>
+		<property name="soundSize">
+			<value>2500</value>
+		</property>
+		<property name="minimumExtent">
+			<value>10</value>
+		</property>
+	</object>
+</objects>

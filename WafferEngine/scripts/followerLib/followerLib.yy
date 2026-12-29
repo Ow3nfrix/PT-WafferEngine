@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"followerLib",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"followerLib",
+  "parent":{
+    "name":"Libraries",
+    "path":"folders/Scripts/Libraries.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

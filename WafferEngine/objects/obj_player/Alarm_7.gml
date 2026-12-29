@@ -1,0 +1,1 @@
+hurted = false

@@ -1,0 +1,2 @@
+part_particles_clear(global.particles)
+part_particles_clear(global.particlesFront)

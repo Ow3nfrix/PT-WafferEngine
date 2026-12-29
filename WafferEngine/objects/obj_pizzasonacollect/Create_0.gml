@@ -1,0 +1,10 @@
+idlespr = spr_player_idle;
+throwspr = spr_player_levelcomplete;
+transitionspr = spr_player_land;
+collectID = noone;
+onebyoneID = noone;
+index = 0;
+showtext = false;
+state = 0
+image_speed = 0.35;
+depth = 0;

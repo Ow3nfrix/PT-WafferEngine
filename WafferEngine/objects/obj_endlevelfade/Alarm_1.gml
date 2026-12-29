@@ -1,0 +1,1 @@
+event_perform_object(obj_rank, ev_alarm, 1)

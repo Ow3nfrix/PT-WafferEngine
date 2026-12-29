@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"achievementLib",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"achievementLib",
+  "parent":{
+    "name":"Libraries",
+    "path":"folders/Scripts/Libraries.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

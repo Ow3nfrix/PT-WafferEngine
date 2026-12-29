@@ -1,0 +1,1 @@
+ds_list_delete(global.followerlist, ds_list_find_index(global.followerlist, id))

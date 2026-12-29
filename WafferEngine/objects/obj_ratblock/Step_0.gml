@@ -1,0 +1,1 @@
+anim_set_if_ended(spr_bump, spr_normal)

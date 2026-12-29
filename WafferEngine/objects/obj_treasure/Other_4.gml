@@ -1,0 +1,1 @@
+sprite_index = get_level(global.currentLevel).treasure_spr

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"bitLib",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"bitLib",
+  "parent":{
+    "name":"Libraries",
+    "path":"folders/Scripts/Libraries.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

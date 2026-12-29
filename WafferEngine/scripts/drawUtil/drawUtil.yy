@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"drawUtil",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"drawUtil",
+  "parent":{
+    "name":"Utils",
+    "path":"folders/Scripts/Utils.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"afterimageLib",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"afterimageLib",
+  "parent":{
+    "name":"Libraries",
+    "path":"folders/Scripts/Libraries.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

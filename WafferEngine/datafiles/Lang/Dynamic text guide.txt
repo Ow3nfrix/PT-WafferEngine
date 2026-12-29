@@ -1,0 +1,28 @@
+Effects:
+[shake] - shake effect
+[updown] - up and down effect (tutorial)
+[/e] - end effect
+
+Inputs:
+[U] - Up
+[D] - Down
+[L] - Left
+[R] - Right
+[J] - Jump
+[G] - Grab
+[M] - Mach
+[T] - Taunt
+[MA] - Confirm (Menu)
+[MB] - Back (Menu)
+[MU] - Up (Menu)
+[MD] - Down (Menu)
+[ML] - Left (Menu)
+[MR] - Right (Menu)
+[MQ] - Quit (Menu)
+[MC] - Clear binding (Menu)
+[MRE] - Reset bindings (Menu)
+[P] - Pause
+
+Available colors
+you can use hex color codes for these
+

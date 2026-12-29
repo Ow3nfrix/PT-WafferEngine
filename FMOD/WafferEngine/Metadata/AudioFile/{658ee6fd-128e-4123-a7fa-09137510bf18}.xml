@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{658ee6fd-128e-4123-a7fa-09137510bf18}">
+		<property name="assetPath">
+			<value>sfx_breakblock2.ogg</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.76400000000000001</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{d89c7251-8cf8-4da0-aa8e-11d3dd6708d9}</destination>
+		</relationship>
+	</object>
+</objects>

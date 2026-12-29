@@ -1,0 +1,1 @@
+anim_set(spr_secretportal_spawnclose)

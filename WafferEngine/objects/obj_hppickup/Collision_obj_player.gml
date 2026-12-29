@@ -1,0 +1,2 @@
+collect();
+instance_destroy();

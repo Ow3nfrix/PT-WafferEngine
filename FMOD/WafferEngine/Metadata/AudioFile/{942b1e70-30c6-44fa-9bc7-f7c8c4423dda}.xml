@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{942b1e70-30c6-44fa-9bc7-f7c8c4423dda}">
+		<property name="assetPath">
+			<value>Your_Mayhem.mp3.mp3</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>174.05387755102041</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{d89c7251-8cf8-4da0-aa8e-11d3dd6708d9}</destination>
+		</relationship>
+	</object>
+</objects>

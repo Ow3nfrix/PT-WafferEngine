@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="EffectPreset" id="{b866a91d-9900-4c2f-b8be-dd2b854ebd1d}">
+		<property name="name">
+			<value>Random pitch</value>
+		</property>
+		<relationship name="folder">
+			<destination>{86643cd0-2b53-4587-aeeb-a33d9f93cef1}</destination>
+		</relationship>
+		<relationship name="effect">
+			<destination>{e5c12dae-11ac-40ba-9b23-6fe7d74630a9}</destination>
+		</relationship>
+	</object>
+	<object class="PitchShifterEffect" id="{e5c12dae-11ac-40ba-9b23-6fe7d74630a9}">
+		<property name="pitch">
+			<value>1</value>
+		</property>
+		<relationship name="modulators">
+			<destination>{978a83d6-e0b6-4c99-8525-8647771c7d0b}</destination>
+		</relationship>
+	</object>
+	<object class="RandomizerModulator" id="{978a83d6-e0b6-4c99-8525-8647771c7d0b}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>pitch</value>
+		</property>
+		<property name="amount">
+			<value>10</value>
+		</property>
+	</object>
+</objects>

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"bossUtil",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"bossUtil",
+  "parent":{
+    "name":"Boss",
+    "path":"folders/Scripts/Boss.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

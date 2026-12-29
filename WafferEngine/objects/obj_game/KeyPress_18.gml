@@ -1,0 +1,2 @@
+global.showcollisions = !global.showcollisions
+toggle_debug_object_visibility(global.showcollisions)

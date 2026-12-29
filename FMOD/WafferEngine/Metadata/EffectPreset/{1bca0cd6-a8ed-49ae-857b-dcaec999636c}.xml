@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="EffectPreset" id="{1bca0cd6-a8ed-49ae-857b-dcaec999636c}">
+		<property name="name">
+			<value>Music</value>
+		</property>
+		<relationship name="folder">
+			<destination>{86643cd0-2b53-4587-aeeb-a33d9f93cef1}</destination>
+		</relationship>
+		<relationship name="effect">
+			<destination>{f7a9453c-8bff-471b-9f0b-db9bad2ddb5e}</destination>
+		</relationship>
+	</object>
+	<object class="GainEffect" id="{f7a9453c-8bff-471b-9f0b-db9bad2ddb5e}">
+		<relationship name="automators">
+			<destination>{6331cfe1-5b2d-403b-9a24-837122088a6f}</destination>
+		</relationship>
+		<relationship name="modulators">
+			<destination>{6d3ffd68-da82-4e0a-9073-77da4125cb3e}</destination>
+		</relationship>
+	</object>
+	<object class="Automator" id="{6331cfe1-5b2d-403b-9a24-837122088a6f}">
+		<property name="nameOfPropertyBeingAutomated">
+			<value>gain</value>
+		</property>
+		<relationship name="automationCurves">
+			<destination>{020fa283-9142-448c-9f31-96903975fe89}</destination>
+		</relationship>
+	</object>
+	<object class="SeekModulator" id="{6d3ffd68-da82-4e0a-9073-77da4125cb3e}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>gain</value>
+		</property>
+		<property name="speedAscending">
+			<value>0.31000000238418579</value>
+		</property>
+	</object>
+	<object class="AutomationCurve" id="{020fa283-9142-448c-9f31-96903975fe89}">
+		<relationship name="parameter">
+			<destination>{11456330-e9db-4d48-adca-1be29ecc5f83}</destination>
+		</relationship>
+		<relationship name="automationPoints">
+			<destination>{a55ebcb0-6e7d-4cbb-ba3a-e01ccde082b8}</destination>
+			<destination>{e6afe0ee-1e3b-453a-b8ab-2dc1c87b18fd}</destination>
+			<destination>{b66d01a7-1506-4ada-b721-337e851872fa}</destination>
+		</relationship>
+	</object>
+	<object class="AutomationPoint" id="{a55ebcb0-6e7d-4cbb-ba3a-e01ccde082b8}">
+		<property name="position">
+			<value>0</value>
+		</property>
+		<property name="value">
+			<value>3.81469727e-06</value>
+		</property>
+	</object>
+	<object class="AutomationPoint" id="{e6afe0ee-1e3b-453a-b8ab-2dc1c87b18fd}">
+		<property name="position">
+			<value>2</value>
+		</property>
+		<property name="value">
+			<value>-80</value>
+		</property>
+	</object>
+	<object class="AutomationPoint" id="{b66d01a7-1506-4ada-b721-337e851872fa}">
+		<property name="position">
+			<value>1</value>
+		</property>
+		<property name="value">
+			<value>-20</value>
+		</property>
+	</object>
+</objects>

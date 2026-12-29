@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"dynamicTextLib",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"dynamicTextLib",
+  "parent":{
+    "name":"Libraries",
+    "path":"folders/Scripts/Libraries.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

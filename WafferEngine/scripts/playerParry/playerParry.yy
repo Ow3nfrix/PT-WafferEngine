@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"playerParry",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"playerParry",
+  "parent":{
+    "name":"States",
+    "path":"folders/Scripts/Player/States.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

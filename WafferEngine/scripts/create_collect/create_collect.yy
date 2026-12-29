@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"create_collect",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"create_collect",
+  "parent":{
+    "name":"Utils",
+    "path":"folders/Scripts/Utils.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

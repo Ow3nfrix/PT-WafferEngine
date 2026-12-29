@@ -1,0 +1,16 @@
+{
+  "$GMScript":"v1",
+  "%Name":"playerSuperjumpprep",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"playerSuperjumpprep",
+  "parent":{
+    "name":"States",
+    "path":"folders/Scripts/Player/States.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+  "tags":[
+    "playerState",
+  ],
+}

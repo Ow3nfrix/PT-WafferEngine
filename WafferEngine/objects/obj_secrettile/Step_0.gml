@@ -1,0 +1,28 @@
+if place_meeting(x, y, obj_player)
+	active = true;
+if active {
+	var b = true;
+	with obj_player {
+		if !place_meeting(x, y, obj_secrettile) {
+			other.active = false;
+			b = false;
+		}
+	}
+	if b {
+		with instance_place(x + 1, y, obj_secrettile)
+			active = true;
+		with instance_place(x - 1, y, obj_secrettile)
+			active = true;
+		with instance_place(x, y + 1, obj_secrettile)
+			active = true;
+		with instance_place(x, y - 1, obj_secrettile)
+			active = true;
+	}
+	depth = max(-8, desireddepth);
+	alpha = approach(alpha, 0, 0.05);
+} else {
+	depth = desireddepth;
+	alpha = approach(alpha, 1, 0.05);
+}
+if place_meeting(x, y, par_enemy)
+	depth = -30;

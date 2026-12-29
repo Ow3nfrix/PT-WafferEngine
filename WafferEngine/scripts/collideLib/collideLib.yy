@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"collideLib",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"collideLib",
+  "parent":{
+    "name":"Libraries",
+    "path":"folders/Scripts/Libraries.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

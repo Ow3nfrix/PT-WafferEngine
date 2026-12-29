@@ -1,0 +1,16 @@
+{
+  "$GMScript":"v1",
+  "%Name":"playerCarry",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"playerCarry",
+  "parent":{
+    "name":"States",
+    "path":"folders/Scripts/Player/States.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+  "tags":[
+    "playerState",
+  ],
+}

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="MixerGroup" id="{4ad33206-60da-4134-ae26-172d9d0c214e}">
+		<property name="name">
+			<value>pause_music</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{8cf41eed-8f58-41f2-a522-24efd8094d08}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{2bb7da01-2ecb-4877-ac60-de195980fc2b}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{8a05a5fe-cd33-49ee-80f0-6ea653e66a93}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{8cf41eed-8f58-41f2-a522-24efd8094d08}">
+		<relationship name="effects">
+			<destination>{9c35c9db-105a-473f-bdce-1cac6c27deb1}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{2bb7da01-2ecb-4877-ac60-de195980fc2b}" />
+	<object class="MixerBusFader" id="{9c35c9db-105a-473f-bdce-1cac6c27deb1}" />
+</objects>

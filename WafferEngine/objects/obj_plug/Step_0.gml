@@ -1,0 +1,8 @@
+with instance_place(x + 1, y, obj_player)
+	receiveDamage()
+with instance_place(x - 1, y, obj_player)
+	receiveDamage()
+with instance_place(x, y + 1, obj_player)
+	receiveDamage()			
+with instance_place(x, y - 1, obj_player)
+	receiveDamage()

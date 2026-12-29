@@ -1,0 +1,63 @@
+,EN
+options_saved,[updown]Options saved!
+options_resetconfig,[updown]Configuration resetted!
+options_pressany,PRESS ANY KEY
+options_back,BACK
+options_yes,YES
+options_no,NO
+options_on,ON
+options_off,OFF
+,
+options_audio,AUDIO
+options_audio_master,MASTER VOLUME
+options_audio_music,MUSIC VOLUME
+options_audio_sfx,SOUND VOLUME
+options_audio_unfocused,UNFOCUSED MUTE
+,
+options_video,VIDEO
+options_video_windowmode,WINDOW MODE
+options_video_windowed,WINDOWED
+options_video_fullscreen,FULLSCREEN
+options_video_borderless,BORDERLESS
+options_video_windowconfirm,ARE YOU SURE
+options_video_windowres,WINDOW RESOLUTION
+options_video_vsync,VSYNC
+options_video_texfilter,TEXTURE FILTERING
+options_video_hud,SHOW HUD
+options_confirm,CONFIRM SETTINGS
+options_video_revert,REVERTING IN {0}...
+,
+options_game,GAME
+options_game_rumble,GAMEPAD RUMBLE
+options_game_shake,SCREEN SHAKE
+options_game_timer,TIMER
+options_game_timertype,TIMER TYPE
+options_game_speedrun,SPEEDRUN TIMER
+,
+options_controls,CONTROLS
+options_controls_keyboard,KEYBOARD
+options_controls_controller,CONTROLLER
+options_controls_resetconfig,RESET CONFIG
+options_controls_bindings,BINDINGS
+options_controls_dirsuperjump,DIR. SUPERJUMP
+options_controls_dirgroundpound,DIR. GROUNDPOUND
+options_controls_deadzones,DEADZONES
+options_controls_joysticksuperjump,JOYSTICK SUPERJUMP
+options_controls_joystickgroundpound,JOYSTICK GROUNDPOUND
+options_controls_generaldeadzone,GENERAL DEADZONE
+options_controls_horizdeadzone,HORIZ. DEADZONE
+options_controls_vertdeadzone,VERT. DEADZONE
+options_controls_pressdeadzone,PRESS DEADZONE
+options_controls_superjumpwalkdz,SUPERJUMP WALK DZ
+options_controls_crouchwalkdz,CROUCH WALK DZ
+,
+options_changebinds,[MRE] Reset binds##[MA] Add bind##[MC] Clear bindings
+menu_accept,MENU ACCEPT
+menu_up,MENU UP
+menu_down,MENU DOWN
+menu_left,MENU LEFT
+menu_right,MENU RIGHT
+menu_back,MENU BACK
+menu_quit,MENU QUIT
+menu_clear,MENU CLEAR
+menu_reset,MENU RESET

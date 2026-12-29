@@ -1,0 +1,6 @@
+draw_self()
+draw_set_mask_begin()
+draw_sprite(sprite_index, 1, x, y)
+draw_set_mask_end(false)
+drawParallax()
+draw_reset_mask()

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"player_init_utils",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"player_init_utils",
+  "parent":{
+    "name":"Init",
+    "path":"folders/Scripts/Player/Init.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
