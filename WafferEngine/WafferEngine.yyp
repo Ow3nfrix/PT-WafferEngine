@@ -105,6 +105,7 @@
     {"$GMIncludedFile":"","%Name":"Music.bank","CopyToMask":-1,"filePath":"datafiles/Audio/Desktop","name":"Music.bank","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
     {"$GMIncludedFile":"","%Name":"SFX.bank","CopyToMask":-1,"filePath":"datafiles/Audio/Desktop","name":"SFX.bank","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
     {"$GMIncludedFile":"","%Name":"gamecontrollerdb.txt","CopyToMask":-1,"filePath":"datafiles","name":"gamecontrollerdb.txt","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
+    {"$GMIncludedFile":"","%Name":".~lock.main.csv#","CopyToMask":-1,"filePath":"datafiles/Lang","name":".~lock.main.csv#","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
     {"$GMIncludedFile":"","%Name":"achievements.csv","CopyToMask":-1,"filePath":"datafiles/Lang","name":"achievements.csv","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
     {"$GMIncludedFile":"","%Name":"Dresser.csv","CopyToMask":-1,"filePath":"datafiles/lang","name":"Dresser.csv","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
     {"$GMIncludedFile":"","%Name":"dresser.csv","CopyToMask":-1,"filePath":"datafiles/Lang","name":"dresser.csv","resourceType":"GMIncludedFile","resourceVersion":"2.0",},

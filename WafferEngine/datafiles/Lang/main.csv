@@ -8,8 +8,8 @@ pause_options,OPTIONS
 pause_cheftasks,CHEF TASKS
 pause_mainmenu,MAIN MENU
 ,
-secret_entered,[updown]You have found % secrets out of 3!
-secret_entered_singular,[updown]You have found % secret out of 3!
+secret_entered,[updown]You have found {0} secrets out of 3!
+secret_entered_singular,[updown]You have found {0} secret out of 3!
 ,
 lap2unlocked,[updown]Lap 2 portals unlocked!
 ,
